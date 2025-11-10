@@ -1,0 +1,5 @@
+{
+    "token": "YOUR_BOT_TOKEN_HERE",
+    "chat_id": "@Azuaje",
+    "use_webhook": false
+}

@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: mlbpicks-dashboard
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run dashboards/picks_dashboard.py --server.port 10000
+  - type: worker
+    name: mlbpicks-bot
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python adapters/telegram_bot.py
